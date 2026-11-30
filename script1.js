@@ -42,7 +42,7 @@ const festivals = {
         title: "Merry<br>Christmas!",
         description: "May your Christmas be filled with love, joy and happiness.",
         footer: "Season's greetings to everyone",
-        symbols: ["❄", "🎄", "⭐", "✨"]
+        symbols: ["❄️", "🎄", "⭐", "✨"]
     }
 
 };
